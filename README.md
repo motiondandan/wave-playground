@@ -1,5 +1,4 @@
 # wave-playground
-# Wave Playground
 
 An interactive motion design experiment exploring
 procedural animation through JavaScript and HTML5 Canvas.
